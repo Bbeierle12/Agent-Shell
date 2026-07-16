@@ -1,3 +1,4 @@
+pub mod repos;
 pub mod routes;
 pub mod state;
 
@@ -64,7 +65,8 @@ pub fn build_router(state: AppState) -> Router {
         .merge(routes::plugin_routes())
         .merge(routes::skill_routes())
         .merge(routes::context_routes())
-        .merge(routes::analytics_routes());
+        .merge(routes::analytics_routes())
+        .merge(repos::repo_routes());
 
     // Terminal routes expose a remote shell — only enable when auth is configured.
     if config.server.auth_token.is_some() {

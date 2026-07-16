@@ -9,6 +9,7 @@ description = "HTTP/WebSocket server mode for agent-shell"
 [dependencies]
 agent-analytics = { workspace = true }
 agent-core = { workspace = true }
+agent-db = { path = "../../../repo-catalog/crates/agent-db" }
 agent-plugins = { workspace = true }
 agent-pty = { workspace = true }
 agent-skills = { workspace = true }
