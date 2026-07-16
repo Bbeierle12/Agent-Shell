@@ -5,3 +5,6 @@ agent-py/.venv/
 agent-py/__pycache__/
 agent-py/.env
 *.pyc
+
+# Forensic audit reports
+.claude/audits/
